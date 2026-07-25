@@ -1,4 +1,7 @@
 # Teach-me-how-to-love-ESPA-OL--PRISIONER0
+Link del juego original
+https://rossaredflyn.itch.io/teach-me-how-to-love
+
 Descarga aqui la traduccion al juego Teach me how to love
 <img width="1738" height="974" alt="image" src="https://github.com/user-attachments/assets/eb1a37ca-a5be-451d-9b81-a114a5bc4be6" />
 <img width="1727" height="983" alt="image" src="https://github.com/user-attachments/assets/cc8afdf6-30f3-4959-9d49-ac1f550bbfaf" />
